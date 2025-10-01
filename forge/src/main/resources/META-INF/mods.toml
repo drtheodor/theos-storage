@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+issueTrackerURL = "https://github.com/drtheodor/storage-mod/issues"
+license = "GNU LGPL 3.0"
+
+[[mods]]
+modId = "theos-storage"
+version = "${version}"
+displayName = "Theo's Amazing Storage Mod"
+authors = "DrTheo_ (Coding), OuoroborosGames (Assets)"
+description = '''
+An amazing storage mod with an amazing performance.
+'''
+logoFile = "assets/theos-storage/icon.png"
+
+[[dependencies.theos-storage]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.theos-storage]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.theos-storage]]
+modId = "architectury"
+mandatory = true
+versionRange = "[9.2.14,)"
+ordering = "AFTER"
+side = "BOTH"

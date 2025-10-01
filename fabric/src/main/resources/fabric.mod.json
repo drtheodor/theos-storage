@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "theos-storage",
+  "version": "${version}",
+  "name": "Theo's Amazing Storage Mod",
+  "description": "An amazing storage mod with an amazing performance.",
+  "authors": [
+    "DrTheo_ (Coding)",
+    "OuoroborosGames (Assets)"
+  ],
+  "contact": {
+    "homepage": "https://github.com/drtheodor/storage-mod"
+  },
+  "license": "LGPL-3.0",
+  "icon": "assets/theos-storage/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.drtheo.storage.fabric.StorageModFabric"
+    ],
+    "client": [
+      "dev.drtheo.storage.fabric.client.StorageModFabricClient"
+    ]
+  },
+  "mixins": [
+    "theos-storage.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "architectury": ">=9.2.14",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
